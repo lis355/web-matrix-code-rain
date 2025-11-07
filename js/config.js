@@ -164,7 +164,7 @@ const versions = {
 		fallSpeed: 0.6,
 		glyphEdgeCrop: 0.15,
 		glyphHeightToWidth: 1.35,
-		rippleTypeName: "box",
+		// rippleTypeName: "box",
 		numColumns: 108,
 		palette: [
 			{ color: hsl(0.4, 0.8, 0.0), at: 0.0 },
@@ -204,7 +204,7 @@ const versions = {
 		brightnessDecay: 0.05,
 		fallSpeed: 0.02,
 		isPolar: true,
-		rippleTypeName: "circle",
+		// rippleTypeName: "circle",
 		rippleSpeed: 0.1,
 		numColumns: 40,
 		palette: [

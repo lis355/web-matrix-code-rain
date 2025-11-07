@@ -18,7 +18,8 @@ const isRunningSwiftShader = () => {
 };
 
 document.body.onload = async () => {
-	const urlParams = new URLSearchParams(window.location.search);
+	const defaultSearchParamsString = "?version=operator&skipIntro=true&bloomSize=0.8&numColumns=250&volumetric=false&rippleTypeName=null"
+	const urlParams = new URLSearchParams(window.location.search || defaultSearchParamsString);
 	const config = makeConfig(Object.fromEntries(urlParams.entries()));
 	const useWebGPU = (await supportsWebGPU()) && ["webgpu"].includes(config.renderer?.toLowerCase());
 	const solution = import(`./${useWebGPU ? "webgpu" : "regl"}/main.js`);
